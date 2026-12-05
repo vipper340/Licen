@@ -1,1 +1,1 @@
-Type=Unlimited User=Qayron StartDate=2026-11-11 Years=1 Months=0 Days=0 RoayleOn=1 Hwid=<>6<69=<698859>5;M5=K5L?59N
+Type=Unlimited User=Qayron StartDate=2026-11-11 Years=1 Months=0 Days=0 RoayleOn=1 Hwid==96A969?>6::9885=85=>58I5N;5IN
